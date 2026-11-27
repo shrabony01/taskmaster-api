@@ -1,4 +1,4 @@
-# TaskMaster API — 
+# TaskMaster API — Middleware project dev
 
 A secure, modular RESTful API built with **Node.js**, **Express**, **MongoDB**, and **Mongoose**. TaskMaster provides user registration and login with **bcrypt** password hashing and **JSON Web Tokens (JWT)**, paired with strict ownership-based authorization so users can only view, modify, or delete their own projects and nested tasks.
 
