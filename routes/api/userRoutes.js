@@ -4,14 +4,14 @@ import { signToken } from "../../utils/auth.js";
 
 const router = Router();
 // POST /api/users/register - Register a new user and return a signed JWT
-router.post('/register',async (requestAnimationFrame,res)=>{
+router.post('/register',async (req,res)=>{
     try{
         const {username,email,password} = req.body;
 
         if(!username || !email || !password){
             return res .status(400).json({message: 'Username, email, and password are required.'});
         }
-        const existingUser = await User.findOne({email:email.toLoweCase() });
+        const existingUser = await User.findOne({email:email.toLowerCase() });
         if(existingUser){
             return res .status(400).json({message : 'A user with this email already exists.'});
         }

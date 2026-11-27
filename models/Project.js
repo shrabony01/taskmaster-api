@@ -12,7 +12,7 @@ const projectSchema = new Schema(
             trim:true,
             default: '',
         },
-        User:{
+        user:{
             type: Schema.Types.ObjectId,
             ref:'User',
             required: true,
